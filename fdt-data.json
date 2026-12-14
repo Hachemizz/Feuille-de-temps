@@ -2,7 +2,7 @@
   "current": {
     "nom": "Hachemi",
     "code": "64",
-    "weekstart": "2026-11-16",
+    "weekstart": "2026-11-23",
     "entries": [],
     "notes": {},
     "km": {},
@@ -10,6 +10,53 @@
     "ot": {}
   },
   "weeks": [
+    {
+      "nom": "Hachemi",
+      "code": "64",
+      "weekstart": "2026-11-30",
+      "entries": [
+        {
+          "id": 1797211574971.216,
+          "jour": "Lundi",
+          "controle": "225481",
+          "heures": "8",
+          "mult": 1,
+          "type": "Inspection",
+          "adresse": "6365 Rue De Saint-Vallier, Montréal QC"
+        },
+        {
+          "id": 1797211613948.5095,
+          "jour": "Mardi",
+          "controle": "225481",
+          "heures": "4",
+          "mult": 1,
+          "type": "Inspection",
+          "adresse": "6365 Rue De Saint-Vallier, Montréal QC"
+        },
+        {
+          "id": 1797217705470.39,
+          "jour": "Mardi",
+          "controle": "225482",
+          "heures": "2",
+          "mult": 1,
+          "type": "Inspection",
+          "adresse": "Rue Fernand-Flipot, Longueuil QC"
+        },
+        {
+          "id": 1797218184806.8848,
+          "jour": "Mardi",
+          "controle": "225483",
+          "heures": "3",
+          "mult": 1,
+          "type": "Inspection",
+          "adresse": "11555 boulevard de Pierrefonds, Montréal QC"
+        }
+      ],
+      "notes": {},
+      "km": {},
+      "r8": {},
+      "ot": {}
+    },
     {
       "nom": "Hachemi",
       "code": "64",
